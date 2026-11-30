@@ -1,0 +1,172 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #141414;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 6%;
+}
+
+header h2 {
+  color: #e50914;
+  font-size: 25px;
+  font-weight: 900;
+}
+
+button {
+  background: #e50914;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 11px 17px;
+  cursor: pointer;
+  margin: 6px;
+}
+
+button:hover {
+  background: #b20710;
+}
+
+section {
+  padding: 45px 20px;
+}
+
+section h1 {
+  font-size: 30px;
+  font-weight: 500;
+}
+
+.profile-grid {
+  max-width: 700px;
+  margin: 40px auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px 20px;
+}
+
+.profile {
+  cursor: pointer;
+}
+
+.avatar {
+  width: 105px;
+  height: 105px;
+  margin: auto;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 55px;
+  border: 3px solid transparent;
+}
+
+.profile:hover .avatar {
+  border-color: white;
+}
+
+.avatar.glow {
+  box-shadow: 0 0 20px red;
+}
+
+.avatar.ring {
+  outline: 2px solid white;
+  outline-offset: 5px;
+}
+
+.avatar.sparkle::after {
+  content: " ✦";
+}
+
+.profile p {
+  color: #ddd;
+}
+
+.movies {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.movies div {
+  background: linear-gradient(135deg, #451c32, #a22b35);
+  width: 180px;
+  height: 130px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  font-weight: bold;
+}
+
+#manager {
+  max-width: 700px;
+  margin: auto;
+}
+
+#manager input,
+#manager select,
+#pinBox input {
+  display: block;
+  width: 90%;
+  max-width: 400px;
+  padding: 12px;
+  margin: 12px auto;
+  background: #292929;
+  color: white;
+  border: 1px solid #555;
+  border-radius: 5px;
+}
+
+.editor {
+  background: #252525;
+  margin: 15px auto;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.editor input {
+  width: 90%;
+}
+
+#pinBox {
+  background: #292929;
+  padding: 25px;
+  max-width: 350px;
+  margin: 20px auto;
+  border-radius: 12px;
+}
+
+#pinError {
+  color: #ff7777;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+@media(max-width: 500px) {
+  .avatar {
+    width: 78px;
+    height: 78px;
+    font-size: 40px;
+  }
+
+  .profile-grid {
+    gap: 25px 8px;
+  }
+
+  section h1 {
+    font-size: 25px;
+  }
+}
